@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html {
+    scrollbar-gutter: stable;
+    overflow-y: scroll;
+}
+body{
+    background-color: #3F4E4F;
+}
+nav{
+    padding-right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    background-color: #1B2631;
+    height: 72px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+  text-decoration: none;
+
+}  
+nav li a{
+    display: inline-block;
+    text-decoration: none;
+    padding: 50px;
+    color: #ffffff;
+    font-size: 18px;
+}
+li a:hover{
+    color: #000000;
+    background-color:  #3F4E4F;
+    border-radius: 150px;
+}
+.r{
+    color: #ffffff;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 60px;
+    margin-left: 230px;
+    margin-top: 100px;
+   
+    width: fit-content;
+}
+.m{
+    position: sticky;
+    margin-top: -363px;
+    margin-left: 20px;
+}
+
+img{
+    transition: transform 0.3s ease-out;
+    box-shadow: none;
+    border: none;
+    outline: none;
+    width: 310px;
+    height: 680px;
+    margin-top: -195px;
+    position: relative;
+    left: 533px;
+    animation-name: move;
+    animation-duration: 1.5s;
+    animation-iteration-count: 1;
+    width: fit-content;
+    transition: width 0.5s ease, height 0.5s ease;
+  
+
+
+}
+@keyframes move{
+    from{
+        left: 2000px;
+    }
+    to{
+        right: 700px;
+    }
+}
+img:hover{
+     transform: scale(1.05); 
+}
+.n{
+    color: #000000;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 20px;
+    margin-top: 108px;
+    margin-left: 0px; 
+    background-color: aqua;
+    padding-right: 400px;
+    
+}
+
+.l{
+    color: #000000;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 20px;
+   display: flex;
+   position: relative;
+   margin-bottom: 200px;
+    margin-top: -160px;
+    margin-left: 490px;
+   justify-content: right;
+   background-color: #ffffff;
+   width: fit-content;
+   padding-left: 400px;
+   
+}
+.t{
+    color: #ffffff;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 45px;
+    margin-left: 0px;
+    margin-top: 100px;
+   
+    width: fit-content;
+}
+.h1{
+    color: #ffffff;
+   text-align: center;
+   font-size: 70px;
+}
+#about{
+    text-align: center;
+    font-size: 40px;
+}
+#skill{
+    text-align: center;
+    font-size: 40px;
+}
+#project{
+    text-align: center;
+    font-size: 40px;
+}
+#contact{
+    text-align: center;
+    font-size: 40px;
+}
