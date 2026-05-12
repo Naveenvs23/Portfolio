@@ -7,6 +7,16 @@
     <title>Naveen v.s</title>
     <link rel="stylesheet" href="pro.css">
     <link rel="icon" type="image/x-icon" href="fav.png">
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "lztL6XXQPLqUJA_M-",
+      });
+   })();
+</script>
 </head>
 
 <body>
@@ -88,10 +98,21 @@ Dynamic Navigation: A responsive header featuring an interactive menu with smoot
     <br>
 <hr>
 <br>
-    <div id="contact">
-        <h2 class="h1">Contact</h2>
-        <p>E-mail:naveencm23@gmail.com</p>       
-    </div>
+<h2 class="h1" > Contact </h2>
+<div id="contact">
+    <div class="lcontent"> 
+                            <form action="">
+                               <label for="name">Name:</label> 
+                               <input id="name" type="text" placeholder="Please Enter Your Name."> <br>
+                               <label for="email">Email:</label> 
+                               <input id="email" type="email" name="" id="email" placeholder="Please Enter Your Email."> <br>
+                               <label for="message">Message:</label> 
+                               <input id="message" class="msg" type="text" placeholder="Send a message....."> 
+                               <button class="btn2" type="button" onclick="sendEmail()" >Send Message</button>
+                            </form>
+                        </div>
+                        </div>
+    <script src="script.js"></script>
 </body>
 
 </html>

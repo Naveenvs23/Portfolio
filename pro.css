@@ -138,3 +138,30 @@ img:hover{
     text-align: center;
     font-size: 40px;
 }
+.lcontent{
+    height: 600px;
+    width: 600px;
+    font-size: 20px;
+}
+form{
+    display: flex;
+    flex-direction:column ;
+    padding-top: 40px;
+    padding-left: 550px;
+}
+input{
+    height: 50px;
+    width: 450px;
+}
+.msg{
+    width: 450px;
+    height: 80px;
+    margin-bottom: 60px;
+}
+.btn2{
+    background-color: rgb(90, 125, 125);
+    height: 50px;
+    width: 200px; 
+    border-radius: 15px;
+    margin-left: 130px;
+}
